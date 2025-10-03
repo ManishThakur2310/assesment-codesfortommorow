@@ -1,0 +1,40 @@
+.main-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    background: #f9f9f9;
+}
+.child-1{
+    display: flex;
+    flex-wrap: wrap;
+}
+.pages{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin: 20px 0;
+}
+.pages button{
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 8px 14px ;
+    cursor: pointer;
+    font-size: 14px;
+}
+.pages button:hover{
+    background-color: #0fcbdf;
+    color: #fff;
+    border-color: #0fcbdf;
+
+
+}
+.pages button.active{
+    background: #e0e0e0;
+    color: #999;
+    cursor: not-allowed;
+    border-color: #ccc;
+}
